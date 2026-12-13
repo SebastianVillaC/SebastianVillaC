@@ -90,7 +90,7 @@ Software developer with practical experience designing internal web applications
 
 Feel free to reach out for collaborations, backend engineering discussions, or software opportunities:
 
-- 🌐 **Portfolio:** [sebastianvillac.github.io/Portfolio](https://portfolio-cdug1a.amplify.app/)
+- 🌐 **Portfolio:** [https://portfolio-cdug1a.amplify.app/](https://portfolio-cdug1a.amplify.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/sebastian-villa-c](https://www.linkedin.com/in/sebastian-villa-c/)
 - ✉️ **Email:** [sebasvilla106@gmail.com](mailto:sebasvilla106@gmail.com)
 
