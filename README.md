@@ -2,7 +2,7 @@
 
 # Sebastian Villa Castillo
 
-<a href="https://portfolio-cdug1a.amplify.app/">
+<a href="https://sebastian.binaryworks.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ADB5&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+Backend+Focus;Cybersecurity+Enthusiast;Systems+Engineering+Student;Building+Reliable+%26+Secure+Systems" alt="Typing SVG" />
 </a>
 
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-cdug1a.amplify.app/" target="_blank">
+  <a href="https://sebastian.binaryworks.dev/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Site-00ADB5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/sebastian-villa-c/" target="_blank">
@@ -31,7 +31,7 @@
 Software developer with practical experience designing internal web applications, automated business solutions, and secure access systems.
 
 > 💡 **Looking for my projects and in-depth background?**  
-> Check out my personal [Portfolio](https://portfolio-cdug1a.amplify.app/) to explore my work, interactive demos, and technical background.
+> Check out my personal [Portfolio](https://sebastian.binaryworks.dev/) to explore my work, interactive demos, and technical background.
 
 - 💼 **Professional Experience:** Former **Software Developer (IT Apprentice) at Procter & Gamble (P&G)**, where I developed internal operational platforms, automated critical workflows to eliminate manual overhead, and integrated security controls aligned with corporate CISSP standards.
 - ⚙️ **Backend & APIs:** Passionate about clean architecture, RESTful API design, database modeling, and asynchronous workloads.
@@ -90,7 +90,7 @@ Software developer with practical experience designing internal web applications
 
 Feel free to reach out for collaborations, backend engineering discussions, or software opportunities:
 
-- 🌐 **Portfolio:** [https://portfolio-cdug1a.amplify.app/](https://portfolio-cdug1a.amplify.app/)
+- 🌐 **Portfolio:** [https://sebastian.binaryworks.dev/](https://sebastian.binaryworks.dev/)
 - 💼 **LinkedIn:** [linkedin.com/in/sebastian-villa-c](https://www.linkedin.com/in/sebastian-villa-c/)
 - ✉️ **Email:** [sebasvilla106@gmail.com](mailto:sebasvilla106@gmail.com)
 
